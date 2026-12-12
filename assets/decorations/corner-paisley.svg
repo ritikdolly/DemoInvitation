@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="cornerGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6DF8E"/>
+      <stop offset="60%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7214"/>
+    </linearGradient>
+  </defs>
+  <path d="M6 110 V14 C6 9.5 9.5 6 14 6 H110" stroke="url(#cornerGold)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M14 94 V18 C14 15.8 15.8 14 18 14 H94" stroke="url(#cornerGold)" stroke-width="1.2" opacity="0.8"/>
+  <!-- Paisley corner motif -->
+  <path d="M18 18 C36 16 48 26 42 38 C36 48 22 44 24 32 C25 26 32 25 34 30" stroke="url(#cornerGold)" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M18 18 C16 36 26 48 38 42" stroke="url(#cornerGold)" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="14" cy="14" r="4" fill="url(#cornerGold)"/>
+  <circle cx="54" cy="14" r="2" fill="url(#cornerGold)"/>
+  <circle cx="14" cy="54" r="2" fill="url(#cornerGold)"/>
+  <path d="M64 14 Q74 24 84 14" stroke="url(#cornerGold)" stroke-width="1.2"/>
+  <path d="M14 64 Q24 74 14 84" stroke="url(#cornerGold)" stroke-width="1.2"/>
+</svg>

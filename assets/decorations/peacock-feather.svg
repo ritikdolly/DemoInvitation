@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" fill="none">
+  <defs>
+    <linearGradient id="featherStem" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#123D2A"/>
+    </linearGradient>
+    <radialGradient id="eyeBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#121C4E"/>
+      <stop offset="55%" stop-color="#1B7A6E"/>
+      <stop offset="85%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#123D2A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M22 148 Q52 92 78 36" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="url(#featherStem)" stroke-width="1.1" opacity="0.85">
+    <path d="M36 122 C20 105 16 86 24 68"/>
+    <path d="M44 106 C26 88 24 66 34 48"/>
+    <path d="M52 90 C36 70 36 48 48 30"/>
+    <path d="M36 122 C58 118 76 106 86 90"/>
+    <path d="M44 106 C68 100 84 86 94 70"/>
+    <path d="M52 90 C76 82 92 68 100 50"/>
+  </g>
+  <ellipse cx="76" cy="40" rx="22" ry="28" transform="rotate(24 76 40)" fill="url(#eyeBlue)"/>
+  <ellipse cx="77" cy="39" rx="10" ry="13" transform="rotate(24 77 39)" fill="#0F4C5C" stroke="#D4AF37" stroke-width="1.2"/>
+  <ellipse cx="78" cy="38" rx="5" ry="7" transform="rotate(24 78 38)" fill="#0B132B"/>
+</svg>

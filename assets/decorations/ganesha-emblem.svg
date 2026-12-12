@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="ganeshaGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE89E"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8A6412"/>
+    </linearGradient>
+    <radialGradient id="haloGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#D4AF37" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="120" r="110" fill="url(#haloGlow)"/>
+  <circle cx="120" cy="120" r="98" stroke="url(#ganeshaGold)" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.7"/>
+  <circle cx="120" cy="120" r="90" stroke="url(#ganeshaGold)" stroke-width="1.2" opacity="0.85"/>
+  <!-- Crown (Mukut) -->
+  <path d="M120 34 L126 48 L138 52 L134 66 L106 66 L102 52 L114 48 Z" fill="url(#ganeshaGold)" opacity="0.9"/>
+  <path d="M104 68 C114 63 126 63 136 68" stroke="url(#ganeshaGold)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Tilak -->
+  <path d="M120 71 V83 M116 74 Q120 79 124 74" stroke="#800020" stroke-width="2" stroke-linecap="round"/>
+  <!-- Left & Right Ears -->
+  <path d="M98 78 C74 72 64 96 76 116 C84 128 96 122 100 110" stroke="url(#ganeshaGold)" stroke-width="3" fill="rgba(212,175,55,0.12)" stroke-linecap="round"/>
+  <path d="M142 78 C166 72 176 96 164 116 C156 128 144 122 140 110" stroke="url(#ganeshaGold)" stroke-width="3" fill="rgba(212,175,55,0.12)" stroke-linecap="round"/>
+  <!-- Head & Curving Trunk (Vakratunda) -->
+  <path d="M100 76 C100 66 140 66 140 76 C144 92 138 110 124 116 C122 134 126 148 138 152 C146 154 150 144 143 139" stroke="url(#ganeshaGold)" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+  <!-- Eyes -->
+  <path d="M108 87 Q112 84 116 87" stroke="#800020" stroke-width="2" stroke-linecap="round"/>
+  <path d="M124 87 Q128 84 132 87" stroke="#800020" stroke-width="2" stroke-linecap="round"/>
+  <!-- Tusks -->
+  <path d="M108 106 C103 111 101 116 104 120" stroke="#FFF8E7" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M133 107 C136 110 137 113 136 115" stroke="#FFF8E7" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Sacred Seated Silhouette & Lotus Pedestal -->
+  <path d="M92 148 C96 130 110 124 120 124 C130 124 144 130 148 148 C158 154 166 166 152 174 C138 180 102 180 88 174 C74 166 82 154 92 148 Z" stroke="url(#ganeshaGold)" stroke-width="2.6" fill="rgba(212,175,55,0.15)"/>
+  <!-- Lotus Seat -->
+  <path d="M72 184 Q120 174 168 184 Q152 198 120 198 Q88 198 72 184 Z" stroke="url(#ganeshaGold)" stroke-width="2.2" fill="rgba(212,175,55,0.2)"/>
+  <path d="M90 184 Q120 196 150 184" stroke="#800020" stroke-width="1.3" opacity="0.65"/>
+</svg>

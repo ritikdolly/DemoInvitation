@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 90" fill="none">
+  <defs>
+    <radialGradient id="marigoldA" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="65%" stop-color="#FF8F00"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </radialGradient>
+    <radialGradient id="marigoldB" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FFF176"/>
+      <stop offset="70%" stop-color="#FFB300"/>
+      <stop offset="100%" stop-color="#EF6C00"/>
+    </radialGradient>
+  </defs>
+  <!-- Scalloped toran string -->
+  <path d="M0,10 Q100,48 200,10 Q300,48 400,10 Q500,48 600,10 Q700,48 800,10" stroke="#D4AF37" stroke-width="2" fill="none"/>
+  <!-- Mango leaves -->
+  <g fill="#123D2A" stroke="#2E6F4E" stroke-width="0.8">
+    <ellipse cx="50" cy="28" rx="6" ry="14" transform="rotate(-18 50 28)"/>
+    <ellipse cx="150" cy="28" rx="6" ry="14" transform="rotate(18 150 28)"/>
+    <ellipse cx="250" cy="28" rx="6" ry="14" transform="rotate(-18 250 28)"/>
+    <ellipse cx="350" cy="28" rx="6" ry="14" transform="rotate(18 350 28)"/>
+    <ellipse cx="450" cy="28" rx="6" ry="14" transform="rotate(-18 450 28)"/>
+    <ellipse cx="550" cy="28" rx="6" ry="14" transform="rotate(18 550 28)"/>
+    <ellipse cx="650" cy="28" rx="6" ry="14" transform="rotate(-18 650 28)"/>
+    <ellipse cx="750" cy="28" rx="6" ry="14" transform="rotate(18 750 28)"/>
+  </g>
+  <!-- Marigold blooms -->
+  <g>
+    <circle cx="0" cy="14" r="10" fill="url(#marigoldA)"/>
+    <circle cx="50" cy="24" r="9" fill="url(#marigoldB)"/>
+    <circle cx="100" cy="30" r="12" fill="url(#marigoldA)"/>
+    <circle cx="150" cy="24" r="9" fill="url(#marigoldB)"/>
+    <circle cx="200" cy="14" r="11" fill="url(#marigoldA)"/>
+    <circle cx="250" cy="24" r="9" fill="url(#marigoldB)"/>
+    <circle cx="300" cy="30" r="12" fill="url(#marigoldA)"/>
+    <circle cx="350" cy="24" r="9" fill="url(#marigoldB)"/>
+    <circle cx="400" cy="14" r="11" fill="url(#marigoldA)"/>
+    <circle cx="450" cy="24" r="9" fill="url(#marigoldB)"/>
+    <circle cx="500" cy="30" r="12" fill="url(#marigoldA)"/>
+    <circle cx="550" cy="24" r="9" fill="url(#marigoldB)"/>
+    <circle cx="600" cy="14" r="11" fill="url(#marigoldA)"/>
+    <circle cx="650" cy="24" r="9" fill="url(#marigoldB)"/>
+    <circle cx="700" cy="30" r="12" fill="url(#marigoldA)"/>
+    <circle cx="750" cy="24" r="9" fill="url(#marigoldB)"/>
+    <circle cx="800" cy="14" r="10" fill="url(#marigoldA)"/>
+  </g>
+  <!-- Hanging Jasmine Drops -->
+  <g fill="#FFF8E7" stroke="#D4AF37" stroke-width="0.6">
+    <line x1="100" y1="42" x2="100" y2="70" stroke="#D4AF37" stroke-width="1"/>
+    <circle cx="100" cy="52" r="3.5"/>
+    <circle cx="100" cy="61" r="3.5"/>
+    <circle cx="100" cy="72" r="5" fill="#800020"/>
+    <line x1="300" y1="42" x2="300" y2="70" stroke="#D4AF37" stroke-width="1"/>
+    <circle cx="300" cy="52" r="3.5"/>
+    <circle cx="300" cy="61" r="3.5"/>
+    <circle cx="300" cy="72" r="5" fill="#800020"/>
+    <line x1="500" y1="42" x2="500" y2="70" stroke="#D4AF37" stroke-width="1"/>
+    <circle cx="500" cy="52" r="3.5"/>
+    <circle cx="500" cy="61" r="3.5"/>
+    <circle cx="500" cy="72" r="5" fill="#800020"/>
+    <line x1="700" y1="42" x2="700" y2="70" stroke="#D4AF37" stroke-width="1"/>
+    <circle cx="700" cy="52" r="3.5"/>
+    <circle cx="700" cy="61" r="3.5"/>
+    <circle cx="700" cy="72" r="5" fill="#800020"/>
+  </g>
+</svg>
